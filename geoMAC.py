@@ -1,3 +1,4 @@
+
 #-----------------------------------------------------------------------
 #Nombre: geoMAC.py
 #Descripción: Script de geolocalización basado en MACs de puntos de acceso
